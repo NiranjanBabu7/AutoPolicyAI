@@ -1,0 +1,7 @@
+boto3
+fastapi
+uvicorn
+requests
+beautifulsoup4
+pandas
+python-dotenv
